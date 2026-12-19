@@ -16,6 +16,10 @@ describe('calculerFrais', () => {
   })
 })
 
+  it('facture 4,90 € pour un panier de 49,99 €', () => {
+    expect(calculerFrais(49.99)).toBe(4.9)
+  })
+
 
 describe('livraison express', () => {
   it('facture 9,90 € en express, quel que soit le montant', () => {
